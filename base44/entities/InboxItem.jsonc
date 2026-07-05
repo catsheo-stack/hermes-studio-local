@@ -1,0 +1,72 @@
+{
+  "name": "InboxItem",
+  "type": "object",
+  "properties": {
+    "email_summary": {
+      "type": "string"
+    },
+    "sender_name": {
+      "type": "string"
+    },
+    "sender_email": {
+      "type": "string"
+    },
+    "detected_contact_id": {
+      "type": "string"
+    },
+    "detected_property_id": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "persona": {
+      "type": "string"
+    },
+    "workflow_type": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string"
+    },
+    "urgency": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "suggested_next_action": {
+      "type": "string"
+    },
+    "reply_required": {
+      "type": "boolean"
+    },
+    "draft_preview": {
+      "type": "string"
+    },
+    "is_sensitive": {
+      "type": "boolean"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "new",
+        "reviewed",
+        "actioned",
+        "dismissed"
+      ]
+    }
+  },
+  "required": [
+    "email_summary",
+    "sender_name"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Workflow",
+  "type": "object",
+  "properties": {
+    "workflow_type": {
+      "type": "string",
+      "enum": [
+        "buyer_journey",
+        "seller_journey",
+        "settlement_journey",
+        "property_access",
+        "internal_operations",
+        "client_care"
+      ]
+    },
+    "stage": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "completed",
+        "waiting"
+      ]
+    },
+    "urgency": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "related_email_summary": {
+      "type": "string"
+    },
+    "next_action": {
+      "type": "string"
+    },
+    "assigned_task_id": {
+      "type": "string"
+    },
+    "reminder_date": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "workflow_type",
+    "stage"
+  ]
+}

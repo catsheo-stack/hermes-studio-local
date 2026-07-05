@@ -1,0 +1,49 @@
+{
+  "name": "Document",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "section_32",
+        "contract_of_sale",
+        "valuation_report",
+        "marketing_invoice",
+        "rental_appraisal",
+        "settlement_statement",
+        "account_sale",
+        "trust_account_details",
+        "photos",
+        "other"
+      ],
+      "default": "other"
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "uploaded_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "placeholder",
+        "pending_integration"
+      ],
+      "default": "placeholder"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

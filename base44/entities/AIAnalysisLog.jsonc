@@ -1,0 +1,188 @@
+{
+  "name": "AIAnalysisLog",
+  "type": "object",
+  "properties": {
+    "original_subject": {
+      "type": "string"
+    },
+    "original_sender_name": {
+      "type": "string"
+    },
+    "original_sender_email": {
+      "type": "string"
+    },
+    "original_received_datetime": {
+      "type": "string"
+    },
+    "original_email_body": {
+      "type": "string"
+    },
+    "extracted_contact_name": {
+      "type": "string"
+    },
+    "extracted_contact_email": {
+      "type": "string"
+    },
+    "extracted_contact_role": {
+      "type": "string",
+      "enum": [
+        "buyer",
+        "seller",
+        "landlord",
+        "tenant",
+        "conveyancer",
+        "property_manager",
+        "accounts",
+        "internal_staff",
+        "broker",
+        "past_client",
+        "unknown"
+      ]
+    },
+    "extracted_property_address": {
+      "type": "string"
+    },
+    "detected_intent": {
+      "type": "string"
+    },
+    "detected_workflow_journey": {
+      "type": "string",
+      "enum": [
+        "buyer_journey",
+        "seller_journey",
+        "settlement_journey",
+        "property_access",
+        "internal_operations",
+        "client_care"
+      ]
+    },
+    "detected_workflow_stage": {
+      "type": "string"
+    },
+    "detected_persona": {
+      "type": "string",
+      "enum": [
+        "first_home_buyer",
+        "investor",
+        "owner_occupier",
+        "experienced_investor",
+        "overseas_owner",
+        "cautious_vendor",
+        "analytical_seller",
+        "warm_lead",
+        "hot_buyer",
+        "past_client",
+        "unknown"
+      ]
+    },
+    "detected_protocol": {
+      "type": "string",
+      "enum": [
+        "buyer_reply_style",
+        "seller_update_style",
+        "valuation_referral_template",
+        "settlement_completion_template",
+        "no_reply_rules",
+        "reminder_rules",
+        "persona_rules",
+        "workflow_stage_rules",
+        "sensitive_email_rules"
+      ]
+    },
+    "urgency": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "risk_level": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "reply_required": {
+      "type": "boolean"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "suggested_due_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "suggested_reply_draft": {
+      "type": "string"
+    },
+    "decision_explanation": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending_review",
+        "approved",
+        "rejected",
+        "needs_review"
+      ],
+      "default": "pending_review"
+    },
+    "reviewed_at": {
+      "type": "string"
+    },
+    "engine_source": {
+      "type": "string"
+    },
+    "raw_analysis_json": {
+      "type": "string"
+    },
+    "user_corrections_json": {
+      "type": "string"
+    },
+    "matched_property_id": {
+      "type": "string"
+    },
+    "matched_property_address": {
+      "type": "string"
+    },
+    "property_match_confidence": {
+      "type": "number"
+    },
+    "property_match_method": {
+      "type": "string",
+      "enum": [
+        "exact",
+        "partial",
+        "user_confirmed",
+        "no_match"
+      ],
+      "default": "no_match"
+    },
+    "user_edited_reply": {
+      "type": "string"
+    },
+    "edit_summary_json": {
+      "type": "string"
+    },
+    "writing_dna_applied": {
+      "type": "boolean"
+    },
+    "writing_dna_lessons_json": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "original_email_body"
+  ]
+}

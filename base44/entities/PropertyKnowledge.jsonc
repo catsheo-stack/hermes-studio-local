@@ -1,0 +1,134 @@
+{
+  "name": "PropertyKnowledge",
+  "type": "object",
+  "properties": {
+    "property_address": {
+      "type": "string"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "section_32",
+        "owners_corp_certificate",
+        "council_rates_notice",
+        "water_rates_notice",
+        "rental_appraisal",
+        "contract_of_sale",
+        "other"
+      ],
+      "default": "other"
+    },
+    "uploaded_filename": {
+      "type": "string"
+    },
+    "uploaded_file_url": {
+      "type": "string"
+    },
+    "owners_corporation_fees": {
+      "type": "number"
+    },
+    "council_rates": {
+      "type": "number"
+    },
+    "water_rates": {
+      "type": "number"
+    },
+    "rental_estimate": {
+      "type": "number"
+    },
+    "lease_expiry": {
+      "type": "string",
+      "format": "date"
+    },
+    "settlement_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "land_size": {
+      "type": "number"
+    },
+    "building_size": {
+      "type": "number"
+    },
+    "special_levies": {
+      "type": "string"
+    },
+    "easements": {
+      "type": "string"
+    },
+    "planning_overlay": {
+      "type": "string"
+    },
+    "building_defects": {
+      "type": "string"
+    },
+    "occupancy_status": {
+      "type": "string"
+    },
+    "extracted_summary": {
+      "type": "string"
+    },
+    "raw_extraction_json": {
+      "type": "string"
+    },
+    "user_corrections_json": {
+      "type": "string"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "pending_review",
+        "verified",
+        "needs_manual_check",
+        "rejected"
+      ],
+      "default": "pending_review"
+    },
+    "source_document_type": {
+      "type": "string"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "reviewed_at": {
+      "type": "string"
+    },
+    "detected_property_addresses_json": {
+      "type": "string"
+    },
+    "selected_property_address": {
+      "type": "string"
+    },
+    "address_detection_confidence": {
+      "type": "number"
+    },
+    "missing_fields_json": {
+      "type": "string"
+    },
+    "extraction_warnings_json": {
+      "type": "string"
+    },
+    "financial_items_json": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "property_match_status": {
+      "type": "string",
+      "enum": [
+        "matched",
+        "possible_match",
+        "no_match",
+        "manual_link_required"
+      ],
+      "default": "no_match"
+    },
+    "property_match_confidence": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "property_address"
+  ]
+}

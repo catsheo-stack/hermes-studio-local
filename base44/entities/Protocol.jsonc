@@ -1,0 +1,34 @@
+{
+  "name": "Protocol",
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "enum": [
+        "buyer_reply_style",
+        "seller_update_style",
+        "valuation_referral_template",
+        "settlement_completion_template",
+        "no_reply_rules",
+        "reminder_rules",
+        "persona_rules",
+        "workflow_stage_rules",
+        "sensitive_email_rules"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "string"
+    },
+    "is_active": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "category",
+    "title",
+    "content"
+  ]
+}

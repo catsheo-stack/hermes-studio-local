@@ -1,0 +1,77 @@
+{
+  "name": "Contact",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "buyer",
+        "seller",
+        "landlord",
+        "tenant",
+        "conveyancer",
+        "property_manager",
+        "accounts",
+        "internal_staff",
+        "broker",
+        "past_client",
+        "unknown"
+      ]
+    },
+    "persona": {
+      "type": "string",
+      "enum": [
+        "first_home_buyer",
+        "investor",
+        "owner_occupier",
+        "experienced_investor",
+        "overseas_owner",
+        "cautious_vendor",
+        "analytical_seller",
+        "warm_lead",
+        "hot_buyer",
+        "past_client",
+        "unknown"
+      ]
+    },
+    "preferred_contact_method": {
+      "type": "string",
+      "enum": [
+        "email",
+        "phone",
+        "sms",
+        "telegram"
+      ]
+    },
+    "relationship_status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "paused",
+        "past",
+        "new"
+      ]
+    },
+    "linked_property_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "full_name"
+  ]
+}

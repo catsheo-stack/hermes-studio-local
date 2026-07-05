@@ -1,0 +1,35 @@
+{
+  "name": "TimelineNote",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "workflow_id": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "source_email": {
+      "type": "string"
+    },
+    "action_taken": {
+      "type": "string"
+    },
+    "next_step": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "date",
+    "summary"
+  ]
+}

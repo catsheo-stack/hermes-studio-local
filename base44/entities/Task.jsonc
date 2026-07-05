@@ -1,0 +1,61 @@
+{
+  "name": "Task",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "task_type": {
+      "type": "string",
+      "enum": [
+        "follow_up",
+        "inspection",
+        "settlement",
+        "document",
+        "admin",
+        "review_request",
+        "price_review",
+        "buyer_follow_up",
+        "seller_follow_up",
+        "lease_follow_up",
+        "sale_follow_up"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ]
+    },
+    "due_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "workflow_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "in_progress",
+        "completed",
+        "cancelled"
+      ]
+    }
+  },
+  "required": [
+    "title"
+  ]
+}

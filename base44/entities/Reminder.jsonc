@@ -1,0 +1,56 @@
+{
+  "name": "Reminder",
+  "type": "object",
+  "properties": {
+    "reminder_type": {
+      "type": "string",
+      "enum": [
+        "buyer_follow_up",
+        "seller_follow_up",
+        "inspection",
+        "settlement",
+        "deposit_deadline",
+        "price_review",
+        "review_request",
+        "lease_decision",
+        "sale_decision",
+        "general"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "time": {
+      "type": "string"
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "workflow_id": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string"
+    },
+    "suggested_action": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "completed",
+        "snoozed",
+        "cancelled"
+      ]
+    }
+  },
+  "required": [
+    "reminder_type",
+    "date"
+  ]
+}

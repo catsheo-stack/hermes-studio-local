@@ -1,0 +1,90 @@
+{
+  "name": "Property",
+  "type": "object",
+  "properties": {
+    "address": {
+      "type": "string"
+    },
+    "property_id": {
+      "type": "string"
+    },
+    "property_type": {
+      "type": "string",
+      "enum": [
+        "house",
+        "apartment",
+        "townhouse",
+        "unit",
+        "land",
+        "commercial"
+      ]
+    },
+    "bedrooms": {
+      "type": "number"
+    },
+    "bathrooms": {
+      "type": "number"
+    },
+    "car_spaces": {
+      "type": "number"
+    },
+    "rent_per_week": {
+      "type": "number"
+    },
+    "lease_status": {
+      "type": "string",
+      "enum": [
+        "vacant",
+        "leased",
+        "month_to_month",
+        "fixed_term",
+        "pending"
+      ]
+    },
+    "council_rates": {
+      "type": "number"
+    },
+    "water_rates": {
+      "type": "number"
+    },
+    "owners_corp_fees": {
+      "type": "number"
+    },
+    "key_number": {
+      "type": "string"
+    },
+    "campaign_status": {
+      "type": "string",
+      "enum": [
+        "not_listed",
+        "pre_market",
+        "listed",
+        "under_offer",
+        "sold",
+        "withdrawn",
+        "off_market"
+      ]
+    },
+    "price_range_low": {
+      "type": "number"
+    },
+    "price_range_high": {
+      "type": "number"
+    },
+    "linked_contact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "address"
+  ]
+}

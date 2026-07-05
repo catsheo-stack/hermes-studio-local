@@ -1,0 +1,84 @@
+{
+  "name": "ProfessionalDNA",
+  "type": "object",
+  "properties": {
+    "dna_category": {
+      "type": "string",
+      "enum": [
+        "writing_dna",
+        "valuation_dna",
+        "advisory_dna",
+        "objection_handling_dna"
+      ]
+    },
+    "dna_subcategory": {
+      "type": "string"
+    },
+    "related_intent": {
+      "type": "string"
+    },
+    "related_journey": {
+      "type": "string"
+    },
+    "related_stage": {
+      "type": "string"
+    },
+    "related_persona": {
+      "type": "string"
+    },
+    "original_analysis_id": {
+      "type": "string"
+    },
+    "source_email_subject": {
+      "type": "string"
+    },
+    "original_ai_reply": {
+      "type": "string"
+    },
+    "catherine_edited_reply": {
+      "type": "string"
+    },
+    "lesson_summary": {
+      "type": "string"
+    },
+    "reusable_rule": {
+      "type": "string"
+    },
+    "preferred_reasoning_patterns_json": {
+      "type": "string"
+    },
+    "avoided_reasoning_patterns_json": {
+      "type": "string"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "application_count": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Draft"
+    },
+    "approved_at": {
+      "type": "string"
+    },
+    "is_catherine_edited": {
+      "type": "boolean",
+      "default": false
+    },
+    "version_history_json": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "original_ai_reply",
+    "catherine_edited_reply"
+  ]
+}

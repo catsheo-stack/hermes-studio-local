@@ -1,0 +1,111 @@
+{
+  "name": "WritingDNA",
+  "type": "object",
+  "properties": {
+    "original_analysis_id": {
+      "type": "string"
+    },
+    "email_subject": {
+      "type": "string"
+    },
+    "email_intent": {
+      "type": "string"
+    },
+    "workflow_journey": {
+      "type": "string"
+    },
+    "workflow_stage": {
+      "type": "string"
+    },
+    "persona": {
+      "type": "string"
+    },
+    "protocol": {
+      "type": "string"
+    },
+    "email_category": {
+      "type": "string"
+    },
+    "ai_suggested_reply": {
+      "type": "string"
+    },
+    "user_edited_reply": {
+      "type": "string"
+    },
+    "edit_summary": {
+      "type": "string"
+    },
+    "tone_detected": {
+      "type": "string"
+    },
+    "style_patterns_json": {
+      "type": "string"
+    },
+    "preferred_phrases_json": {
+      "type": "string"
+    },
+    "avoided_phrases_json": {
+      "type": "string"
+    },
+    "reasoning_patterns_json": {
+      "type": "string"
+    },
+    "market_experience_added": {
+      "type": "boolean"
+    },
+    "client_education_added": {
+      "type": "boolean"
+    },
+    "gives_direct_answer_first": {
+      "type": "boolean"
+    },
+    "softens_difficult_information": {
+      "type": "boolean"
+    },
+    "preferred_opening_style": {
+      "type": "string"
+    },
+    "preferred_sign_off": {
+      "type": "string"
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "application_count": {
+      "type": "number",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Draft"
+    },
+    "approved_at": {
+      "type": "string"
+    },
+    "dna_category": {
+      "type": "string"
+    },
+    "dna_subcategory": {
+      "type": "string"
+    },
+    "reusable_rule": {
+      "type": "string"
+    },
+    "version_history_json": {
+      "type": "string"
+    },
+    "is_catherine_edited": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "ai_suggested_reply",
+    "user_edited_reply"
+  ]
+}

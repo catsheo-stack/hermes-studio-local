@@ -1,0 +1,56 @@
+{
+  "name": "DraftApproval",
+  "type": "object",
+  "properties": {
+    "original_email_summary": {
+      "type": "string"
+    },
+    "hermes_extraction_summary": {
+      "type": "string"
+    },
+    "workflow_type": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "suggested_action": {
+      "type": "string"
+    },
+    "draft_reply": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "edited",
+        "regenerating",
+        "rejected",
+        "no_reply_needed"
+      ]
+    },
+    "sensitivity_level": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "sensitive",
+        "highly_sensitive"
+      ]
+    },
+    "linked_contact_id": {
+      "type": "string"
+    },
+    "linked_property_id": {
+      "type": "string"
+    },
+    "workflow_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "original_email_summary",
+    "draft_reply"
+  ]
+}
